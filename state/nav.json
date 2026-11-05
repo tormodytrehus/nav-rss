@@ -1,66 +1,187 @@
 {
   "version": 1,
   "initialized": true,
-  "latest_period": "2026-09",
-  "latest_source_url": "https://www.nav.no/_/attachment/download/a0f4cedd-6b53-4b8c-8ffd-4b5af3530171:4f2c5bf4fe61bdeb23ca93cd9216591e25997103/202609_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx",
+  "latest_period": "2026-10",
+  "latest_source_url": "https://www.nav.no/_/attachment/download/152b8241-1a20-4a53-9bc3-53e1b990b5eb:7bdf9e5d99f7a619924d8dac752be5c8ff25140d/202610_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx",
   "latest_values": {
     "5022": {
       "name": "Rennebu",
-      "total_jobseekers": 37,
-      "fully_unemployed": 24,
+      "total_jobseekers": 34,
+      "fully_unemployed": 22,
       "partly_unemployed": 11,
       "labour_market_measures": "*",
-      "fully_unemployed_pct": 2,
+      "fully_unemployed_pct": 1.8,
       "partly_unemployed_pct": 0.9,
       "measures_pct": "*",
-      "new_vacancies": 5
+      "new_vacancies": 1
     },
     "5029": {
       "name": "Skaun",
-      "total_jobseekers": 112,
-      "fully_unemployed": 72,
-      "partly_unemployed": 30,
-      "labour_market_measures": 10,
+      "total_jobseekers": 127,
+      "fully_unemployed": 83,
+      "partly_unemployed": 32,
+      "labour_market_measures": 12,
       "fully_unemployed_pct": "*",
       "partly_unemployed_pct": "*",
       "measures_pct": "*",
-      "new_vacancies": 20
+      "new_vacancies": 18
     },
     "5055": {
       "name": "Heim",
       "total_jobseekers": 112,
-      "fully_unemployed": 65,
-      "partly_unemployed": 32,
-      "labour_market_measures": 15,
-      "fully_unemployed_pct": 2.2,
+      "fully_unemployed": 58,
+      "partly_unemployed": 34,
+      "labour_market_measures": 20,
+      "fully_unemployed_pct": 2,
       "partly_unemployed_pct": 1.1,
-      "measures_pct": 0.5,
-      "new_vacancies": 14
+      "measures_pct": 0.7,
+      "new_vacancies": 8
     },
     "5059": {
       "name": "Orkland",
-      "total_jobseekers": 282,
-      "fully_unemployed": 152,
-      "partly_unemployed": 74,
-      "labour_market_measures": 56,
-      "fully_unemployed_pct": 1.6,
-      "partly_unemployed_pct": 0.8,
+      "total_jobseekers": 313,
+      "fully_unemployed": 198,
+      "partly_unemployed": 61,
+      "labour_market_measures": 54,
+      "fully_unemployed_pct": 2.1,
+      "partly_unemployed_pct": 0.6,
       "measures_pct": 0.6,
-      "new_vacancies": 128
+      "new_vacancies": 122
     },
     "5061": {
       "name": "Rindal",
-      "total_jobseekers": 16,
-      "fully_unemployed": 9,
+      "total_jobseekers": 21,
+      "fully_unemployed": 13,
       "partly_unemployed": 5,
       "labour_market_measures": "*",
       "fully_unemployed_pct": "*",
       "partly_unemployed_pct": "*",
       "measures_pct": "*",
-      "new_vacancies": 3
+      "new_vacancies": 1
     }
   },
   "events": [
+    {
+      "id": "nav-kommune-2026-10",
+      "period": "2026-10",
+      "period_label": "Oktober 2026",
+      "source_url": "https://www.nav.no/_/attachment/download/152b8241-1a20-4a53-9bc3-53e1b990b5eb:7bdf9e5d99f7a619924d8dac752be5c8ff25140d/202610_A400%20Arbeidssokere%20og%20ledige%20stillinger.%20Kommune%20og%20kjennetegn.%20Maaned.xlsx",
+      "observed_at": "2026-11-05T15:38:11.120838+00:00",
+      "values": {
+        "5022": {
+          "name": "Rennebu",
+          "total_jobseekers": 34,
+          "fully_unemployed": 22,
+          "partly_unemployed": 11,
+          "labour_market_measures": "*",
+          "fully_unemployed_pct": 1.8,
+          "partly_unemployed_pct": 0.9,
+          "measures_pct": "*",
+          "new_vacancies": 1
+        },
+        "5029": {
+          "name": "Skaun",
+          "total_jobseekers": 127,
+          "fully_unemployed": 83,
+          "partly_unemployed": 32,
+          "labour_market_measures": 12,
+          "fully_unemployed_pct": "*",
+          "partly_unemployed_pct": "*",
+          "measures_pct": "*",
+          "new_vacancies": 18
+        },
+        "5055": {
+          "name": "Heim",
+          "total_jobseekers": 112,
+          "fully_unemployed": 58,
+          "partly_unemployed": 34,
+          "labour_market_measures": 20,
+          "fully_unemployed_pct": 2,
+          "partly_unemployed_pct": 1.1,
+          "measures_pct": 0.7,
+          "new_vacancies": 8
+        },
+        "5059": {
+          "name": "Orkland",
+          "total_jobseekers": 313,
+          "fully_unemployed": 198,
+          "partly_unemployed": 61,
+          "labour_market_measures": 54,
+          "fully_unemployed_pct": 2.1,
+          "partly_unemployed_pct": 0.6,
+          "measures_pct": 0.6,
+          "new_vacancies": 122
+        },
+        "5061": {
+          "name": "Rindal",
+          "total_jobseekers": 21,
+          "fully_unemployed": 13,
+          "partly_unemployed": 5,
+          "labour_market_measures": "*",
+          "fully_unemployed_pct": "*",
+          "partly_unemployed_pct": "*",
+          "measures_pct": "*",
+          "new_vacancies": 1
+        }
+      },
+      "previous_values": {
+        "5022": {
+          "name": "Rennebu",
+          "total_jobseekers": 37,
+          "fully_unemployed": 24,
+          "partly_unemployed": 11,
+          "labour_market_measures": "*",
+          "fully_unemployed_pct": 2,
+          "partly_unemployed_pct": 0.9,
+          "measures_pct": "*",
+          "new_vacancies": 5
+        },
+        "5029": {
+          "name": "Skaun",
+          "total_jobseekers": 112,
+          "fully_unemployed": 72,
+          "partly_unemployed": 30,
+          "labour_market_measures": 10,
+          "fully_unemployed_pct": "*",
+          "partly_unemployed_pct": "*",
+          "measures_pct": "*",
+          "new_vacancies": 20
+        },
+        "5055": {
+          "name": "Heim",
+          "total_jobseekers": 112,
+          "fully_unemployed": 65,
+          "partly_unemployed": 32,
+          "labour_market_measures": 15,
+          "fully_unemployed_pct": 2.2,
+          "partly_unemployed_pct": 1.1,
+          "measures_pct": 0.5,
+          "new_vacancies": 14
+        },
+        "5059": {
+          "name": "Orkland",
+          "total_jobseekers": 282,
+          "fully_unemployed": 152,
+          "partly_unemployed": 74,
+          "labour_market_measures": 56,
+          "fully_unemployed_pct": 1.6,
+          "partly_unemployed_pct": 0.8,
+          "measures_pct": 0.6,
+          "new_vacancies": 128
+        },
+        "5061": {
+          "name": "Rindal",
+          "total_jobseekers": 16,
+          "fully_unemployed": 9,
+          "partly_unemployed": 5,
+          "labour_market_measures": "*",
+          "fully_unemployed_pct": "*",
+          "partly_unemployed_pct": "*",
+          "measures_pct": "*",
+          "new_vacancies": 3
+        }
+      }
+    },
     {
       "id": "nav-kommune-2026-09",
       "period": "2026-09",
